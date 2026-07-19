@@ -12,7 +12,7 @@ This project trains a RandomForest classifier on 49,000+ historical internationa
 
 ## Dataset
 
-- Source: [International football results from 1872 to 2026](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017) (Kaggle)
+- Source: [International football results, 1872–2017](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017) (Kaggle)
 - ~49,500 matches across all international competitions
 - Used the most recent 8,000 matches for training (recent form is more relevant than 19th-century matches)
 
@@ -59,4 +59,4 @@ This project trains a RandomForest classifier on 49,000+ historical internationa
 
 ---
 
-Built by [Manpreet](www.linkedin.com/in/manpreet-kaur-loyal-34096b360) as a weekend project timed with the World Cup 2026 Final.
+Built by [Manpreet](https://www.linkedin.com/in/manpreet-kaur-loyal-34096b360) as a weekend project timed with the World Cup 2026 Final.
