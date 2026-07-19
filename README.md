@@ -8,7 +8,7 @@ A machine learning demo that predicts football match outcomes (Home Win / Draw /
 
 This project trains a RandomForest classifier on 49,000+ historical international football matches (1872–2026) to predict match outcome probabilities based on team identity and recent form. It's deployed as an interactive Streamlit app.
 
-**This is a demo/portfolio project, not a serious prediction tool.** Football outcomes are inherently hard to predict — professional betting markets with live team news, injuries, and player-level data still only reach ~55-60% accuracy. This project is meant to demonstrate an end-to-end ML pipeline, not compete with those systems.
+**This is a demo project, not a serious prediction tool.** Football outcomes are inherently hard to predict — professional betting markets with live team news, injuries, and player-level data still only reach ~55-60% accuracy. This project is meant to demonstrate an end-to-end ML pipeline, not compete with those systems.
 
 ## Dataset
 
